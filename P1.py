@@ -13,3 +13,5 @@ if health >= 5:
     print("please wait in the waiting room.")
 elif health < 5:
     print("go straight and left to the emergency room. ")
+else health >10 :
+    print("please enter a number between 1 and 10")
